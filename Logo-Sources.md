@@ -1,7 +1,6 @@
-# Logo Sources
 There are various locations I can get logos from. I'm trying to get various older logos as well, in original formats/hex coloring, as some of them are not available on the Wayback Machine.
 
-## NBA Team Logos
+# NBA Team Logos
 The most recent logos were obtained via NBA Media Central direct links.
 
 ### Atlantic Division
