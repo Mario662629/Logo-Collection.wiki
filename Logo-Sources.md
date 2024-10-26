@@ -38,7 +38,7 @@ The most recent logos were obtained via NBA Media Central direct links.
 * Phoenix Suns: https://mediacentral.nba.com/wp-content/uploads/logos/nba/phx/Phoenix_Suns_logos.zip
 * Sacramento Kings: https://mediacentral.nba.com/wp-content/uploads/logos/nba/sac/Sacramento_Kings_Logos.zip
 
-# Southwest Division
+### Southwest Division
 * Dallas Mavericks: https://mediacentral.nba.com/wp-content/uploads/logos/nba/dal/Dallas_Mavericks_logos.zip
 * Houston Rockets: https://mediacentral.nba.com/wp-content/uploads/logos/nba/hou/Houston_Rockets_Logos.zip
 * Memphis Grizzlies: https://mediacentral.nba.com/wp-content/uploads/logos/nba/mem/Memphis_Grizzlies_Logos.zip
